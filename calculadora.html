@@ -15,6 +15,7 @@
     <button onclick="restar()" id="btnRestar">Restar</button>
     <button onclick="multiplicar()" id="btnMultiplicar">Multiplicar</button>
     <button onclick="dividir()" id="btnDividir">Dividir</button>
+    <button onclick="porcentaje()" id="btnPorcentaje">Porcentaje (%)</button>
 
     <p>
       Esta es una calculadora simple<br />que solo contiene funciones basicas
@@ -25,49 +26,40 @@
         const n1 = parseFloat(document.getElementById("num1").value);
         const n2 = parseFloat(document.getElementById("num2").value);
 
-        if (isNaN(n1) || isNaN(n2)) {
-          document.getElementById("resultado").innerHTML =
-            "Por favor, digite números válidos.";
-        } else {
-          document.getElementById("resultado").innerHTML =
-            "Resultado: " + (n1 + n2);
-        }
+        document.getElementById("resultado").innerHTML =
+          "Resultado: " + (n1 + n2);
       }
+
       function restar() {
         const n1 = parseFloat(document.getElementById("num1").value);
         const n2 = parseFloat(document.getElementById("num2").value);
 
-        if (isNaN(n1) || isNaN(n2)) {
-          document.getElementById("resultado").innerHTML =
-            "Por favor, digite números válidos.";
-        } else {
-          document.getElementById("resultado").innerHTML =
-            "Resultado: " + (n1 - n2);
-        }
+        document.getElementById("resultado").innerHTML =
+          "Resultado: " + (n1 - n2);
       }
+
       function multiplicar() {
         const n1 = parseFloat(document.getElementById("num1").value);
         const n2 = parseFloat(document.getElementById("num2").value);
 
-        if (isNaN(n1) || isNaN(n2)) {
-          document.getElementById("resultado").innerHTML =
-            "Por favor, digite números válidos.";
-        } else {
-          document.getElementById("resultado").innerHTML =
-            "Resultado: " + n1 * n2;
-        }
+        document.getElementById("resultado").innerHTML =
+          "Resultado: " + n1 * n2;
       }
+
       function dividir() {
         const n1 = parseFloat(document.getElementById("num1").value);
         const n2 = parseFloat(document.getElementById("num2").value);
 
-        if (isNaN(n1) || isNaN(n2)) {
-          document.getElementById("resultado").innerHTML =
-            "Por favor, digite números válidos.";
-        } else {
-          document.getElementById("resultado").innerHTML =
-            "Resultado: " + n1 / n2;
-        }
+        document.getElementById("resultado").innerHTML =
+          "Resultado: " + n1 / n2;
+      }
+
+      function porcentaje() {
+        const n1 = parseFloat(document.getElementById("num1").value);
+        const n2 = parseFloat(document.getElementById("num2").value);
+
+        document.getElementById("resultado").innerHTML =
+          "Resultado: " + (n1 * n2) / 100;
       }
     </script>
   </body>

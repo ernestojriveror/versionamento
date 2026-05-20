@@ -1,0 +1,15 @@
+TESTE CALCULADORA
+
+1- É uma calculadora com funções básicas.
+2- possui duas entradas numéricas e quatro botões com a funcionalidade de somar, subtrair, multiplicar e dividir.
+
+plano do teste:
+
+1** Primeiro vou testar se cada entrada e verificar que só recebe numero.
+2** vou verificar que sempre que um campo estiver vazio, uma mensagem é enviada ao usuário solicitando 
+    que ele insira um numero valido.
+3** Após disso, vou verificar se cada botão executa sua função: somar, subtrair, multiplicar e dividir.
+4** Se tudo funcionar corretamente, entregarei a calculadora ao cliente.
+5** Verifique os botões de adição, subtração, multiplicação e divisão; eles existem y funcionam.
+6** Verifique os resultados de cada operação, incluindo a porcentagem, e o resultado foi o esperado.
+7** Teste se, sempre que um campo de entrada não tiver um valor numérico ou não receber um  valor, retornar uma mensagem de alerta.
